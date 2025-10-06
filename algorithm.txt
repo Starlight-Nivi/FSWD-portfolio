@@ -1,0 +1,34 @@
+Home Component:
+Has user's name, subtitle, and call-to-action button linking to projects.
+Displays hero section with gradient background and smooth scrolling.
+Includes responsive design for all screen sizes.
+
+About Component:
+Has profile picture and description in two-column layout.
+Shows personal information and background details.
+Stacks vertically on mobile devices for better readability.
+
+Navbar Component:
+Has brand link, navigation menu, and hamburger toggle for mobile.
+Provides smooth navigation to different sections of the page.
+Includes collapsible menu for responsive design.
+
+Projects Component:
+Has project cards with images, titles, descriptions, and links.
+Displays portfolio projects in a responsive grid layout.
+Includes hover effects and links to live demos and GitHub repos.
+
+Skills Component:
+Has skill badges and education section.
+Shows technical skills with progress indicators.
+Includes educational background and certifications.
+
+Contact Component:
+Has contact form with name, email, and message fields, plus contact info and social links.
+Includes form validation and submission handling.
+Displays contact information and social media profiles.
+
+Footer Component:
+Has copyright text with current year.
+Includes additional links and information.
+Provides consistent branding across the website.
